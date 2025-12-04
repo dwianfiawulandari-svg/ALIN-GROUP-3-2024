@@ -1,0 +1,7 @@
+PS C:\Users\Dwi Anfia\OneDrive\New folder\alin bismillah> 
+git init
+git add .
+git commit -m "Initial Streamlit app upload"
+git remote add origin https://github.com/username/nama-repo.git
+git push -u origin main
+git push -u origin master
